@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suikou.ezoai.jp/sitemap.xml

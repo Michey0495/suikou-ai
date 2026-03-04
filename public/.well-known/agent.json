@@ -1,0 +1,27 @@
+{
+  "name": "推敲AI",
+  "description": "AI-powered日本語文章品質改善エージェント。テキストを6カテゴリ（敬語修正・読みやすさ・冗長表現削除・トーン変換・表現の豊かさ・論理構成）で分析し、品質スコアと改善案を提示します。",
+  "url": "https://suikou.ezoai.jp",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "analyze_text",
+      "name": "日本語文章分析・改善",
+      "description": "入力された日本語テキストを6カテゴリで包括的に分析し、品質スコア（0-100）と具体的な改善案を返します。",
+      "tags": ["japanese", "writing", "grammar", "proofreading", "text-improvement"]
+    }
+  ],
+  "provider": {
+    "organization": "ezoai.jp"
+  },
+  "authentication": {
+    "schemes": []
+  },
+  "mcpEndpoint": "https://suikou.ezoai.jp/api/mcp"
+}

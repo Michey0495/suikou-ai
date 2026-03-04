@@ -1,0 +1,29 @@
+# 推敲AI (suikou.ezoai.jp)
+
+> AI-powered日本語文章品質改善ツール
+
+## 概要
+推敲AIは、日本語テキストをAIが6つのカテゴリで包括的に分析・改善するWebツールです。
+テキストを貼り付けるだけで、品質スコア（0-100）と具体的な改善案を提示します。
+
+## 改善カテゴリ
+1. 敬語修正 - 尊敬語・謙譲語・丁寧語の誤用を修正
+2. 読みやすさ - 一文の長さ、漢字比率、接続詞を最適化
+3. 冗長表現削除 - 不要な繰り返し・回りくどい表現を簡潔化
+4. トーン変換 - フォーマル/ややカジュアル/カジュアルへ変換
+5. 表現の豊かさ - 単調な表現をバリエーション豊かに
+6. 論理構成 - 論理的なつながり・整合性をチェック
+
+## API
+- MCP Server: POST https://suikou.ezoai.jp/api/mcp
+- Agent Card: https://suikou.ezoai.jp/.well-known/agent.json
+
+## ページ一覧
+- / - トップページ（サービス説明・CTA）
+- /editor - 文章エディタ（分析・改善実行）
+- /check/keigo - 敬語修正の解説
+- /check/readability - 読みやすさの解説
+- /check/redundancy - 冗長表現削除の解説
+- /check/tone - トーン変換の解説
+- /check/expression - 表現の豊かさの解説
+- /check/logic - 論理構成の解説
